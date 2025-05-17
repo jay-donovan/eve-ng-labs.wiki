@@ -21,6 +21,9 @@ the final topology looks like this.
 <img src="https://github.com/jay-donovan/eve-ng-labs/blob/main/wiki-images/eve-ng-pfsense-topology.png" height="300">
 
 ### initial config
-<img src="https://github.com/jay-donovan/eve-ng-labs/blob/main/wiki-images/pfsense-ha/eve-ng-pfsense-interface-selection.png" height="300">
 
 <img width="550" alt="eve-ng-pfsense-interface-selection" src="https://github.com/user-attachments/assets/355bed8e-3eb6-4f11-86cc-9992cab85c0b" />
+
+Selected vtnet0 as internet and vtnet1 as LAN, the other will be left as unassigned for now.
+
+Complete this on both firewalls.
