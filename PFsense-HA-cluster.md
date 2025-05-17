@@ -34,13 +34,13 @@ set the password (this will need to be changed later)
 
 Complete this on both firewalls.
 
-On the windows PC we are going to disable an interface as both firewalls will default to 192.168.1.1 and the two interfaces with the same IP range will cause issues.
-
 <img width="550" alt="Screenshot 2025-05-17 at 12 21 36 pm" src="https://github.com/user-attachments/assets/cfbd3ee4-9e9a-4157-883e-659919728cf4" />
 
-Once the NIC is disabled you will need to navigate to 192.168.1.1 and start configuring it.
+On the windows PC we are going to disable an interface as both firewalls will default to 192.168.1.1 and the two interfaces with the same IP range will cause issues.
 
 <img width="550" alt="Screenshot 2025-05-17 at 12 18 18 pm" src="https://github.com/user-attachments/assets/9d9f906e-d13c-4b9a-b8d8-b5645752da5e" />
+
+Once the NIC is disabled you will need to navigate to 192.168.1.1 and start configuring it.
 
 
 
