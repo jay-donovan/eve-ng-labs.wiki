@@ -26,4 +26,10 @@ the final topology looks like this.
 
 Selected vtnet0 as internet and vtnet1 as LAN, the other will be left as unassigned for now.
 
+<img width="528" alt="Screenshot 2025-05-17 at 12 14 14 pm" src="https://github.com/user-attachments/assets/22a8277c-106e-40e2-b67d-48cbefb40280" />
+
+
+set the password (this will need to be changed later)
+
+
 Complete this on both firewalls.
