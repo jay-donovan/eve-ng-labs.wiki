@@ -19,3 +19,20 @@ ESXI works ok but I the following machine settings are needed to get ESXI to wor
 * QEMU Arch x86_64
 * QEMU Nic vmxnet3
 
+# Proxmox
+I have installed Proxmox and installed an OS on proxmox, it seems to work fine but I have not fully tested its functionally
+
+### Proxmox Version 9
+Download on the Proxmox website [here](https://www.proxmox.com/en/downloads)
+
+Upload the iso file to eve-ng using WinSCP / CyberDuck to:
+
+/opt/unetlab/addons/qemu/linux-proxmox-v9
+
+name the iso file cdrom.iso
+
+now ssh into the eve-ng server using putty or terminal, we are going to create the drive for proxmox to install on
+
+`cd /opt/unetlab/addons/qemu/linux-proxmox-v9`
+
+`/opt/qemu/bin/qemu-img create -f qcow2 virtioa.qcow2 60G`
