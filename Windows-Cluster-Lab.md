@@ -1,0 +1,8 @@
+#Windows Server 2022 Failover Cluster
+In this lab we are going to create a failover cluster from scratch. Because we are running this lab in EVE-NG we are going to use a Windows Server as our SAN.
+
+## EVE-NG Topology
+* 4 X L2 Switches
+* 1 X PFSense Firewall
+* 1 X Windows Server 2022 | two drives 1x 60GB 1x 500GB
+* 2 X Windows Server 2022 Core 
