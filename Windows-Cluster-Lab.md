@@ -6,7 +6,10 @@ In this lab we are going to create a failover cluster from scratch. Because we a
 * 1 X PFSense Firewall
 * 1 X Windows Server 2022 | two drives 1x 60GB 1x 500GB
 * 2 X Windows Server 2022 Core 
-* 1 x Windows 10 PC
+* 1 X Windows 10 PC
+
+<img width="553" height="570" alt="Screenshot 2025-08-19 at 5 45 24 pm" src="https://github.com/user-attachments/assets/63933e94-bd10-4804-bf69-2232f9cf7c65" />
+ 
 
 ## IP Ranges
 | Purpose  | VLAN ID | IP/Mask| Gateway |
