@@ -18,3 +18,21 @@ In this lab we are going to create a failover cluster from scratch. Because we a
 | iSCSI Fault Domain 2  | 111  | 192.168.111.0/24  | N/A  |
 | Cluster Management  | 112  | 192.168.112.0/24  | 192.168.112.1  |
 | Live Migration  | 113  | 192.168.113.0/24  | N/A |
+
+## Pfsense firewall initial configuration
+ensure VNC is selected
+
+## Windows Core Server Setup
+Install the OS on the Windows Core Servers and complete windows updates.
+
+Next we will install Application Compatibility Features on demand, this will give us access to tools like:
+* mmc.exe
+* Disk Manager
+* Event Viewer
+* File Explore
+* Hyper-v manager
+* and many more
+
+from sconfig select 15 to exit to powershell and enter this command
+
+`Add-WindowsCapability -Online -Name "ServerCore.AppCompatibility~~~~0.0.1.0"`
