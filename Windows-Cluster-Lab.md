@@ -187,9 +187,11 @@ In powershell on Host 1 we will use the following commands
 `Get-IscsiTarget | Where-Object TargetPortalAddress -eq $Portal4 | ForEach-Object { Connect-IscsiTarget -NodeAddress $_.NodeAddress -IsPersistent $true -IsMultipathEnabled $true -InitiatorPortalAddress $InitiatorIP2 -TargetPortalAddress $Portal4 -ErrorAction SilentlyContinue }`
 
 <img width="763" height="126" alt="Screenshot 2025-08-20 at 7 34 39 pm" src="https://github.com/user-attachments/assets/1974fe71-7353-40d3-ad92-79193f88c08c" />
-<img width="763" height="19" alt="Screenshot 2025-08-20 at 7 34 54 pm" src="https://github.com/user-attachments/assets/68beac6c-e49a-43b6-8c57-4b451cae9672" />
-<img width="763" height="19" alt="Screenshot 2025-08-20 at 7 35 09 pm" src="https://github.com/user-attachments/assets/bd7989e0-a1b0-4ac2-8c3b-e6e49708f74f" />
-<img width="763" height="19" alt="Screenshot 2025-08-20 at 7 35 22 pm" src="https://github.com/user-attachments/assets/2b16d5d5-a89e-4532-848c-c12adde97d55" />
+<img width="758" height="338" alt="Screenshot 2025-08-20 at 8 23 23 pm" src="https://github.com/user-attachments/assets/a5161020-8819-4419-b5c3
+<img width="758" height="150" alt="Screenshot 2025-08-20 at 8 23 40 pm" src="https://github.com/user-attachments/assets/55b4b147-24ff-4911-b5fe-998f7bedfb88" />
+-d78684aec9b5" />
+<img width="758" height="150" alt="Screenshot 2025-08-20 at 8 23 52 pm" src="https://github.com/user-attachments/assets/255d1644-6efa-4f72-be76-f57d0d7cda67" />
+
 <img width="763" height="168" alt="Screenshot 2025-08-20 at 7 34 19 pm" src="https://github.com/user-attachments/assets/529906f5-7151-4324-a6e7-2febe2fa37e7" />
 
 Complete the same setups on Host-2 with the Host-2 IP addresses 
@@ -200,8 +202,19 @@ Complete the same setups on Host-2 with the Host-2 IP addresses
 
 `$InitiatorIP2 = "192.168.111.11"`
 
+## Final Setup of SAN
+Now the hosts are pointing at the SAN we need to create volumes and map them.
+
+Login to the SAN and open server manager select File and Storage Services > iSCSI > to create an iSCSI virtual disk, start the New iSCSI Virtual Disk Wizard
+
+<img width="701" height="279" alt="Screenshot 2025-08-20 at 7 55 15 pm" src="https://github.com/user-attachments/assets/c65d3596-ca1c-456a-8dea-5558902c3b36" />
+
+Select type a custom path and select your 500GB disk.
+Name the Virtual Disk - I called mine SAN-1, Select the size, I selected 150GB and dynamically expanding, Select New iSCSI target, Name the target, I called mine HOSTS, Click Add, Select the cache on the target server
 
 
 `# Claim all iSCSI devices for MPIO`
 
 `Start-Process -FilePath "mpclaim.exe" -ArgumentList "-r -i -d 9" -Verb RunAs -Wait`
+
+
