@@ -1,5 +1,5 @@
 # EVE-NG Physical / Bare Metal Cluster
-For my personal EVE-NG Cluster I wanted something that was low power, high spec and a small form factor. For my first node a decided on a Lenovo ThinkCentre M75q Gen 5 Tiny, I selected the Ryzen 7 CPU but left all other specs the same. It is cheaper to purchase a hard drive and memory after market and install them yourself. I purchased two 32GB DIMMs of RAM and a 4TB M.2 SATA Drive and installed them.
+For my personal EVE-NG Cluster I wanted something that was low power, high spec and a small form factor. For my first node a decided on a Lenovo ThinkCentre M75q Gen 5 Tiny, I selected the Ryzen 7 CPU but left all other specs the same. It is cheaper to purchase a hard drive and memory after market and install them yourself. I purchased two 64GB DIMMs of RAM and a 4TB M.2 SATA Drive and installed them.
 
 although this was cost effective some I had some issues with vJunos images in EVE-NG that I could not get to boot correctly.
 
